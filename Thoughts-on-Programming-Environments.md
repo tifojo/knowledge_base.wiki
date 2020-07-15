@@ -1,0 +1,3 @@
+# The Problem
+
+As the complexity of modern software increases, and as software penetrates ever deeper into modern life, the need to make the instruments of software creation more humane and accessible has never been greater. The lack of diversity in the software industry, and the concentration of power in the hands of a few large corporations, are now widely discussed issues, but the role that the fundamental _tools_ of the software industry—languages, libraries, frameworks, and programming environments—play in creating these problems largely goes unaddressed.
