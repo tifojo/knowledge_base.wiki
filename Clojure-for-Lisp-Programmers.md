@@ -64,3 +64,20 @@ Notes on Rich Hickey's "Clojure for Lisp Programmers"
 * Overloading:
     - Multiple function bodies within one definition
     - Fast dispatch without conditionals
+
+## Part 2
+
+[Clojure for Lisp Programmers (Part 2)](https://youtu.be/7mbcYxHO0nM)
+
+### Destructuring
+
+* "Abstract structural binding" in parameter lists, `let` forms, etc.
+* Vectors destructure sequential things:
+    - `(let [[a b] '(1 2)] [a b])` => `[1 2]`
+* Maps destructure associative things:
+    - `(let [{a :a, b :b} {:a 1, :b 2}] [a b])` => `[1 2]`
+
+### Polymorphism
+
+* Multimethods:
+    - Dispatch function is an arbitrary function of method's arguments
