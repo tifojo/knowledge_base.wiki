@@ -25,3 +25,9 @@ https://www.linkedin.com/learning/building-modern-projects-with-react/the-react-
 1. Export both connected and unconnected versions of a component (unconnected version is useful for testing)
 2. Don't dispatch actions or perform async operations inside reducers (use thunk instead)
 3. Components that are connected to the store become less reusable. Consider abstracting out a parent component
+
+## Adding redux-thunk
+
+1. `npm install redux-thunk redux-devtools-extension @babel/runtime # for async thunks`
+2. `npm install --save-dev @babel/plugin-transform-runtime`
+3. Add `@babel/plugin-transform-runtime` to `.babelrc`
