@@ -52,6 +52,7 @@ Notes on Rich Hickey's "Clojure for Lisp Programmers"
 
 * Changed somewhat in newer versions of Clojure (`lazy-seq` instead of `lazy-cons`)
 * Implement the same interface as non-lazy sequences, so can be freely mixed
+* Not generators/iterators. Uses a thunk inside of a cons cell
 
 ### Functional programming
 
@@ -81,3 +82,17 @@ Notes on Rich Hickey's "Clojure for Lisp Programmers"
 
 * Multimethods:
     - Dispatch function is an arbitrary function of method's arguments
+    - Cached after the first invocation
+
+### Metadata
+
+* Attached to data, but does not affect equality semantics
+* Literal metadata in reader can be used to give compiler hints
+
+### Concurrency
+
+* Mutable objects/shared data structures are a problem for concurrency
+* OOP creates a difficult-to-understand "graph of interconnected changing things"
+* Need idiomatic immutable-by-default semantics in the language
+* Indirect references to immutable data structures
+* Software transactional memory
