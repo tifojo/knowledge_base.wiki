@@ -53,6 +53,7 @@ Notes on Rich Hickey's "Clojure for Lisp Programmers"
 * Changed somewhat in newer versions of Clojure (`lazy-seq` instead of `lazy-cons`)
 * Implement the same interface as non-lazy sequences, so can be freely mixed
 * Not generators/iterators. Uses a thunk inside of a cons cell
+* Details here: https://gist.github.com/finalfantasia/b20a2a2d3a3ac445e456fbbf2db38cae
 
 ### Functional programming
 
