@@ -54,6 +54,7 @@ Notes on Rich Hickey's "Clojure for Lisp Programmers"
 * Implement the same interface as non-lazy sequences, so can be freely mixed
 * Not generators/iterators. Uses a thunk inside of a cons cell
 * Details here: https://gist.github.com/finalfantasia/b20a2a2d3a3ac445e456fbbf2db38cae
+* More: https://medium.com/@pwentz/laziness-in-clojure-3d83645bf7f3
 
 ### Functional programming
 
